@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Equisé · Personas para startups</title>
+  <meta name="description" content="Acompañamos a founders de startups early stage a contratar, ordenar roles y sumar gente sin frenar el producto." />
+  <link rel="canonical" href="https://equise.com.ar/startups/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Equisé" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:url" content="https://equise.com.ar/startups/" />
+  <meta property="og:title" content="Equisé · Personas para startups" />
+  <meta property="og:description" content="Acompañamos a founders de startups early stage a contratar, ordenar roles y sumar gente sin frenar el producto." />
+  <meta property="og:image" content="https://equise.com.ar/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Equipo de trabajo reunido alrededor de una mesa, con el logo de Equisé" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="../images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #1c2d45;
+      --navy-2: #24395a;
+      --terra: #7a3e32;
+      --terra-lt: #9e5444;
+      --cream: #f4ede0;
+      --linen: #ede4d3;
+      --warm-gray: #c8bcac;
+      --text: #2a2018;
+      --text-mid: #5a4e42;
+      --white: #faf8f4;
+      --ok: #4f7a5a;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    a { color: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 2rem; }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.1; }
+    .eyebrow { font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); font-weight: 500; margin-bottom: 1rem; }
+    section { padding: 6rem 0; }
+    .section-title { font-size: clamp(2rem, 4vw, 3rem); color: var(--navy); margin-bottom: 1rem; max-width: 22ch; }
+    .lead { font-size: 1.1rem; color: var(--text-mid); max-width: 60ch; }
+
+    .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .9rem 1.6rem; border-radius: 3px; font-size: .95rem; font-weight: 500; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+    .btn-primary { background: var(--terra); color: var(--cream); }
+    .btn-primary:hover { background: var(--terra-lt); }
+    .btn-ghost { border: 1px solid rgba(244,237,224,.4); color: var(--cream); }
+    .btn-ghost:hover { background: rgba(244,237,224,.08); }
+    .btn-line { border: 1px solid var(--navy); color: var(--navy); }
+    .btn-line:hover { background: var(--navy); color: var(--cream); }
+
+    /* NAV */
+    nav { position: absolute; top: 0; left: 0; right: 0; z-index: 10; }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    nav img { height: 2rem; display: block; }
+    nav a.cta { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--cream); text-decoration: none; border: 1px solid rgba(244,237,224,.4); padding: .5rem 1.1rem; border-radius: 2px; }
+
+    /* HERO */
+    .hero { background: var(--navy); color: var(--cream); padding: 10rem 0 6rem; position: relative; overflow: hidden; }
+    .hero::after { content: ""; position: absolute; right: -12rem; top: -6rem; width: 34rem; height: 34rem; border-radius: 50%; background: radial-gradient(circle, rgba(158,84,68,.35), transparent 65%); pointer-events: none; }
+    .hero .eyebrow { color: var(--warm-gray); }
+    .hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); max-width: 16ch; margin-bottom: 1.5rem; }
+    .hero h1 em { font-style: italic; color: #e3b8a8; }
+    .hero p { font-size: 1.15rem; color: var(--warm-gray); max-width: 56ch; margin-bottom: 2.5rem; }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .hero-stages { margin-top: 4.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(244,237,224,.15); border: 1px solid rgba(244,237,224,.15); border-radius: 4px; overflow: hidden; position: relative; z-index: 1; }
+    .hero-stages div { background: var(--navy); padding: 1.2rem 1.4rem; }
+    .hero-stages b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 500; color: var(--cream); }
+    .hero-stages span { font-size: .85rem; color: var(--warm-gray); }
+
+    /* DOLORES */
+    .pains { background: var(--cream); }
+    .pain-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .pain { background: var(--white); border: 1px solid var(--linen); border-radius: 4px; padding: 1.6rem; }
+    .pain q { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; line-height: 1.25; color: var(--navy); quotes: "“" "”"; margin-bottom: .75rem; }
+    .pain p { font-size: .92rem; color: var(--text-mid); }
+    .pains .after { margin-top: 2.5rem; font-size: 1.05rem; color: var(--text); max-width: 62ch; }
+
+    /* OFERTAS */
+    .offer-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .offer { border: 1px solid var(--linen); border-radius: 4px; padding: 2rem; display: flex; flex-direction: column; background: var(--white); }
+    .offer .num { font-size: .75rem; letter-spacing: .14em; color: var(--terra); font-weight: 600; }
+    .offer h3 { font-size: 1.9rem; color: var(--navy); margin: .4rem 0 .6rem; }
+    .offer .for { font-size: .95rem; color: var(--text-mid); margin-bottom: 1.2rem; }
+    .offer dl { display: grid; grid-template-columns: 7.5rem 1fr; gap: .55rem 1rem; font-size: .9rem; border-top: 1px solid var(--linen); padding-top: 1.2rem; margin-top: auto; }
+    .offer dt { color: var(--terra); font-weight: 500; }
+    .offer dd { color: var(--text); }
+    .offer .start { margin-top: 1.4rem; display: inline-block; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--cream); background: var(--navy); padding: .3rem .7rem; border-radius: 2px; align-self: flex-start; }
+
+    /* MUESTRAS */
+    .samples-grid { margin-top: 3rem; display: grid; grid-template-columns: 1.2fr 1fr; gap: 1.5rem; }
+    .sample { border: 1px solid var(--linen); border-radius: 4px; background: var(--white); overflow: hidden; }
+    .sample header { padding: .9rem 1.2rem; border-bottom: 1px solid var(--linen); display: flex; justify-content: space-between; align-items: center; font-size: .85rem; color: var(--text-mid); }
+    .sample header b { color: var(--navy); font-weight: 600; }
+    .sample .body { padding: 1.5rem 1.2rem; }
+    .tag { font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; padding: .15rem .5rem; border-radius: 2px; background: var(--linen); color: var(--text-mid); }
+
+    .org { display: flex; flex-direction: column; align-items: center; gap: 1.2rem; }
+    .org .row { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; position: relative; }
+    .node { border: 1px solid var(--warm-gray); border-radius: 3px; padding: .45rem .7rem; font-size: .8rem; text-align: center; background: var(--white); min-width: 6.5rem; }
+    .node small { display: block; color: var(--text-mid); font-size: .7rem; }
+    .node.lead-n { background: var(--navy); color: var(--cream); border-color: var(--navy); }
+    .node.lead-n small { color: var(--warm-gray); }
+    .node.vac { border-style: dashed; border-color: var(--terra); color: var(--terra); }
+    .branch { display: flex; flex-direction: column; gap: .5rem; align-items: center; }
+    .line { width: 1px; height: .9rem; background: var(--warm-gray); }
+    .legend { margin-top: 1.2rem; display: flex; gap: 1rem; font-size: .75rem; color: var(--text-mid); justify-content: center; }
+    .legend i { display: inline-block; width: .8rem; height: .8rem; border: 1px dashed var(--terra); vertical-align: -1px; margin-right: .3rem; }
+
+    .tracker li { list-style: none; display: grid; grid-template-columns: 1fr auto; gap: .3rem 1rem; padding: .65rem 0; border-bottom: 1px solid var(--linen); font-size: .88rem; }
+    .tracker li:last-child { border-bottom: 0; }
+    .st { font-size: .72rem; padding: .1rem .5rem; border-radius: 2px; white-space: nowrap; }
+    .st.done { background: #e3ede5; color: var(--ok); }
+    .st.prog { background: #f3e4dc; color: var(--terra); }
+    .st.next { background: var(--linen); color: var(--text-mid); }
+    .bar { height: 6px; background: var(--linen); border-radius: 3px; overflow: hidden; margin-bottom: 1rem; }
+    .bar span { display: block; height: 100%; width: 58%; background: var(--terra); }
+    .samples-note { margin-top: 1rem; font-size: .85rem; color: var(--text-mid); }
+
+    /* COMO */
+    .how { background: var(--cream); }
+    .how-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    .how-grid div { border-top: 2px solid var(--terra); padding-top: 1rem; }
+    .how-grid b { display: block; color: var(--navy); font-size: 1.05rem; margin-bottom: .4rem; }
+    .how-grid p { font-size: .92rem; color: var(--text-mid); }
+
+    /* FOUNDERS */
+    .team-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: center; }
+    .team-grid img { width: 100%; border-radius: 4px; display: block; }
+    .team-grid p { color: var(--text-mid); margin-bottom: 1rem; max-width: 52ch; }
+
+    /* CTA */
+    .final { background: var(--terra); color: var(--cream); text-align: center; }
+    .final h2 { font-size: clamp(2rem, 4.5vw, 3.2rem); margin: 0 auto 1rem; max-width: 20ch; }
+    .final p { color: #f0d9cf; max-width: 52ch; margin: 0 auto 2.2rem; }
+    .final .actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .final .btn-primary { background: var(--cream); color: var(--terra); }
+    .final .btn-primary:hover { background: var(--white); }
+    footer { background: var(--navy); color: var(--warm-gray); font-size: .85rem; padding: 2rem 0; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    footer a { color: var(--warm-gray); }
+
+    @media (max-width: 860px) {
+      section { padding: 4.5rem 0; }
+      .wrap { padding: 0 1.25rem; }
+      .hero { padding-top: 8rem; }
+      .hero-stages { grid-template-columns: repeat(2, 1fr); }
+      .pain-grid, .offer-grid, .samples-grid, .team-grid { grid-template-columns: 1fr; }
+      .how-grid { grid-template-columns: 1fr 1fr; }
+      .team-grid { gap: 2rem; }
+      .offer dl { grid-template-columns: 1fr; gap: .2rem; }
+      .offer dd { margin-bottom: .5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="../index.html"><img src="../images/logo_horizontal.png" alt="Equisé" /></a>
+    <a class="cta" href="#hablemos">Hablemos</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Equisé para founders</p>
+    <h1>Construyes rápido. <em>Tu equipo también.</em></h1>
+    <p>Contratar bien, que cada uno sepa qué le toca y sumar gente sin frenar el producto. Eso hacemos con founders de startups early stage, de los 5 a los 50.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#hablemos">Hablemos</a>
+      <a class="btn btn-ghost" href="#ofertas">Mira qué hacemos</a>
+    </div>
+    <div class="hero-stages">
+      <div><b>5 personas</b><span>Todos hacen de todo</span></div>
+      <div><b>10 personas</b><span>Las primeras contrataciones pesan</span></div>
+      <div><b>20 personas</b><span>Ya no alcanza con una reunión</span></div>
+      <div><b>50 personas</b><span>La cultura se cuida o se pierde</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="pains">
+  <div class="wrap">
+    <p class="eyebrow">¿Te suena?</p>
+    <h2 class="section-title">Si dijiste alguna de estas, sigue leyendo</h2>
+    <div class="pain-grid">
+      <div class="pain"><q>Todo pasa por mí.</q><p>Cada decisión termina en tu escritorio. El equipo espera y tú no das abasto.</p></div>
+      <div class="pain"><q>Contratamos a las apuradas.</q><p>El puesto era para ayer. Alguna incorporación salió mal y costó meses.</p></div>
+      <div class="pain"><q>No sé bien quién hace qué.</q><p>Las tareas se pisan o quedan sin dueño. Nadie tiene escrito qué se espera de su rol.</p></div>
+      <div class="pain"><q>Los nuevos aprenden preguntando.</q><p>Sin inducción, cada persona que entra le saca horas a los que ya estaban.</p></div>
+      <div class="pain"><q>Con 5 éramos otro equipo.</q><p>Lo que los hacía rápidos y cercanos se va diluyendo con cada ingreso.</p></div>
+      <div class="pain"><q>Un área de RRHH, todavía no.</q><p>Sabes que hay que ordenar, pero no tienes tiempo ni presupuesto para armar un área.</p></div>
+    </div>
+    <p class="after">Entramos, armamos contigo lo que hace falta y nos vamos cuando el equipo lo sostiene solo. Sin burocracia y sin procesos de empresa grande.</p>
+  </div>
+</section>
+
+<section id="ofertas">
+  <div class="wrap">
+    <p class="eyebrow">Qué hacemos</p>
+    <h2 class="section-title">Cuatro maneras de arrancar</h2>
+    <p class="lead">Elige una o combina. Antes de empezar sabes qué te llevás y cuándo.</p>
+    <div class="offer-grid">
+
+      <article class="offer">
+        <span class="num">01</span>
+        <h3>Diagnóstico rápido</h3>
+        <p class="for">Algo no está funcionando en el equipo y no sabes por dónde empezar.</p>
+        <dl>
+          <dt>Qué hacemos</dt><dd>Hablamos con los founders y con el equipo. Miramos roles, reuniones y cómo se toman las decisiones.</dd>
+          <dt>Te llevas</dt><dd>De 3 a 5 prioridades y un plan para los próximos 90 días.</dd>
+          <dt>Plazo</dt><dd>3 a 4 semanas</dd>
+        </dl>
+        <span class="start">Para arrancar</span>
+      </article>
+
+      <article class="offer">
+        <span class="num">02</span>
+        <h3>Primeras contrataciones</h3>
+        <p class="for">Los puestos que no puedes errar: tu primer líder de ventas, de operaciones o de producto.</p>
+        <dl>
+          <dt>Qué hacemos</dt><dd>Armamos el perfil contigo, buscamos, filtramos y entrevistamos. Te traemos una terna con nuestra lectura de cada persona.</dd>
+          <dt>Te llevas</dt><dd>La persona contratada y un proceso de selección que tu equipo puede repetir.</dd>
+          <dt>Plazo</dt><dd>4 a 6 semanas por búsqueda</dd>
+        </dl>
+      </article>
+
+      <article class="offer">
+        <span class="num">03</span>
+        <h3>Estructura para escalar</h3>
+        <p class="for">Todo pasa por los founders y el equipo ya no entra en una sola reunión.</p>
+        <dl>
+          <dt>Qué hacemos</dt><dd>Ordenamos roles, quién reporta a quién y quién decide qué. Dejamos marcadas las próximas contrataciones.</dd>
+          <dt>Te llevas</dt><dd>Organigrama, descripciones de puesto y un mapa de decisiones que todos entienden.</dd>
+          <dt>Plazo</dt><dd>4 a 6 semanas</dd>
+        </dl>
+      </article>
+
+      <article class="offer">
+        <span class="num">04</span>
+        <h3>Onboarding y cultura</h3>
+        <p class="for">Entra gente seguido y quieres que rinda rápido y entienda cómo juegan.</p>
+        <dl>
+          <dt>Qué hacemos</dt><dd>Bajamos los valores a cosas concretas del día a día, armamos los primeros 30 días de cada ingreso y los ritmos del equipo.</dd>
+          <dt>Te llevas</dt><dd>Guía de bienvenida, checklist de ingreso y agenda de reuniones del equipo.</dd>
+          <dt>Plazo</dt><dd>3 a 4 semanas</dd>
+        </dl>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Cómo se ve el trabajo</p>
+    <h2 class="section-title">Entregables que se usan al día siguiente</h2>
+    <p class="lead">Todo vive en una página privada de tu equipo y se actualiza mientras avanzamos.</p>
+    <div class="samples-grid">
+
+      <div class="sample">
+        <header><b>Estructura del equipo</b><span class="tag">Ejemplo</span></header>
+        <div class="body">
+          <div class="org">
+            <div class="row"><div class="node lead-n">CEO<small>Founder</small></div></div>
+            <div class="row">
+              <div class="branch"><div class="line"></div><div class="node lead-n">CTO<small>Founder</small></div><div class="line"></div><div class="node">Backend<small>2 personas</small></div><div class="node">Frontend</div><div class="node vac">QA<small>próxima</small></div></div>
+              <div class="branch"><div class="line"></div><div class="node">Growth<small>Líder</small></div><div class="line"></div><div class="node">Marketing</div><div class="node vac">Ventas<small>próxima</small></div></div>
+              <div class="branch"><div class="line"></div><div class="node vac">Operaciones<small>próxima</small></div><div class="line"></div><div class="node">Soporte<small>2 personas</small></div></div>
+            </div>
+          </div>
+          <div class="legend"><span><i></i>Próxima contratación</span></div>
+        </div>
+      </div>
+
+      <div class="sample">
+        <header><b>Avance del trabajo</b><span class="tag">Ejemplo</span></header>
+        <div class="body">
+          <div class="bar"><span></span></div>
+          <ul class="tracker">
+            <li>Diagnóstico y prioridades <span class="st done">Listo</span></li>
+            <li>Organigrama y roles <span class="st done">Listo</span></li>
+            <li>Perfil de líder de Operaciones <span class="st done">Listo</span></li>
+            <li>Búsqueda de líder de Operaciones <span class="st prog">En curso</span></li>
+            <li>Primeros 30 días de cada ingreso <span class="st prog">En curso</span></li>
+            <li>Ritmos del equipo <span class="st next">Próximo</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+    <p class="samples-note">Ejemplos con datos ficticios.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <p class="eyebrow">Cómo trabajamos</p>
+    <h2 class="section-title">Al ritmo de una startup</h2>
+    <div class="how-grid">
+      <div><b>Poco tiempo tuyo</b><p>Una reunión por semana con los founders. El resto lo resolvemos con el equipo.</p></div>
+      <div><b>Todo claro desde el día uno</b><p>Antes de arrancar sabes qué te entregamos, cuándo y cuánto cuesta.</p></div>
+      <div><b>Remoto o en persona</b><p>Trabajamos con equipos distribuidos. Si estás en Buenos Aires, nos vemos.</p></div>
+      <div><b>Queda en casa</b><p>Documentos y procesos simples que tu equipo sigue usando cuando terminamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap team-grid">
+    <img src="../images/founders.webp" loading="lazy" alt="Eduardo Asilian y Ximena Pecile, socios de Equisé" />
+    <div>
+      <p class="eyebrow">Quiénes somos</p>
+      <h2 class="section-title">Edu y Xime</h2>
+      <p>Más de 20 años armando equipos y liderando áreas de RRHH, en empresas de todos los tamaños.</p>
+      <p>Con startups trabajamos mano a mano con los founders, sin intermediarios. Nos gusta estar cerca cuando el equipo cambia más rápido que la forma de gestionarlo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="hablemos">
+  <div class="wrap">
+    <h2>Cuéntanos qué estás construyendo</h2>
+    <p>Una charla de 45 minutos para entender en qué momento está tu equipo y ver cómo te podemos ayudar. Sin costo.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/5491173578219?text=Hola%20Equis%C3%A9%2C%20tengo%20una%20startup%20y%20quiero%20agendar%20una%20charla." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:info@equise.com.ar?subject=Startup%20%C2%B7%20quiero%20agendar%20una%20charla">info@equise.com.ar</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Equisé · Consultoría de RRHH y estrategia organizacional · Buenos Aires</span>
+    <span class="foot-links"><a href="../index.html">Conoce Equisé</a> · <a href="../privacidad.html">Política de privacidad</a></span>
+  </div>
+</footer>
+
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/51373412.js"></script>
+</body>
+</html>
