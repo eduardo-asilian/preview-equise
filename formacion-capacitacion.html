@@ -71,7 +71,7 @@
   .hero::before { content:''; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--terra); }
   .hero::after { content:''; position:absolute; right:-100px; top:-100px; width:380px; height:380px; border-radius:50%; background:radial-gradient(circle,rgba(117,68,55,0.1) 0%,transparent 70%); pointer-events:none; }
   .hero-inner { max-width:800px; position:relative; z-index:1; }
-  .hero-label { font-size:10px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:20px; }
+  .hero-label { font-size:12px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:20px; }
   .hero-title { font-family:'Cormorant Garamond',serif; font-size:clamp(43.7px,6.9vw,71.3px); font-weight:600; color:var(--white); line-height:1.1; margin-bottom:22px; }
   .hero-title em { color:var(--cream); font-style:italic; }
   .hero-body { font-size:17px; color:var(--cream-dk); line-height:1.75; max-width:620px; margin-bottom:36px; font-weight:300; }
@@ -80,12 +80,12 @@
   .stat-item { flex:1; text-align:center; padding:0 20px; border-right:1px solid rgba(255,255,255,0.2); }
   .stat-item:last-child { border-right:none; }
   .stat-num { font-family:'Cormorant Garamond',serif; font-size:34.5px; font-weight:600; color:var(--white); display:block; line-height:1; margin-bottom:4px; }
-  .stat-label { font-size:11px; color:rgba(255,255,255,0.75); text-transform:uppercase; letter-spacing:1px; }
+  .stat-label { font-size:12px; color:rgba(255,255,255,0.75); text-transform:uppercase; letter-spacing:1px; }
   .section { padding:80px 60px; }
   .section.alt { background:var(--cream); }
   .section.dark { background:var(--navy); }
   .section-header { margin-bottom:52px; }
-  .sec-label { font-size:10px; color:var(--terra); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:10px; }
+  .sec-label { font-size:12px; color:var(--terra); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:10px; }
   .sec-label.light { color:rgba(229,226,215,0.5); }
   .sec-title { font-family:'Cormorant Garamond',serif; font-size:clamp(29.9px,4.6vw,41.4px); color:var(--navy); font-weight:600; line-height:1.2; }
   .sec-title.light { color:var(--white); }
@@ -96,11 +96,11 @@
   .product-card:hover { transform:translateY(-4px); box-shadow:0 20px 50px rgba(40,55,74,0.12); }
   .product-num { font-family:'Cormorant Garamond',serif; font-size:57.5px; font-weight:600; color:var(--cream-dk); line-height:1; margin-bottom:14px; }
   .product-title { font-family:'Cormorant Garamond',serif; font-size:25.3px; font-weight:600; color:var(--navy); line-height:1.25; margin-bottom:8px; }
-  .product-subtitle { font-size:13px; color:var(--terra); font-weight:500; font-style:italic; margin-bottom:20px; }
+  .product-subtitle { font-size:14px; color:var(--terra); font-weight:500; font-style:italic; margin-bottom:20px; }
   .product-divider { width:40px; height:2px; background:var(--terra); margin-bottom:20px; opacity:0.4; }
   .product-body { font-size:14.5px; color:var(--text); line-height:1.75; margin-bottom:28px; }
   .feature-list { list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:28px; }
-  .feature-list li { font-size:13.5px; color:var(--text); line-height:1.55; padding-left:18px; position:relative; }
+  .feature-list li { font-size:14px; color:var(--text); line-height:1.55; padding-left:18px; position:relative; }
   .feature-list li::before { content:'—'; position:absolute; left:0; color:var(--terra); font-size:11px; top:2px; }
   .product-badge { display:flex; align-items:center; gap:10px; font-size:12px; color:var(--terra); font-weight:500; padding-top:20px; border-top:1px solid rgba(117,68,55,0.15); }
   .badge-dot { width:7px; height:7px; border-radius:50%; background:var(--terra); flex-shrink:0; }
@@ -108,20 +108,20 @@
   .step { background:rgba(255,255,255,0.05); border:1px solid rgba(229,226,215,0.1); padding:32px 24px; border-radius:2px; }
   .step-num { font-family:'Cormorant Garamond',serif; font-size:41.4px; font-weight:600; color:var(--cream-dk); line-height:1; margin-bottom:14px; }
   .step-title { font-family:'Cormorant Garamond',serif; font-size:18.4px; font-weight:600; color:var(--white); margin-bottom:10px; }
-  .step-body { font-size:13.5px; color:var(--cream-dk); line-height:1.65; }
+  .step-body { font-size:14px; color:var(--cream-dk); line-height:1.65; }
   .diff-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
   .diff-item { padding:28px 24px; border:1px solid rgba(40,55,74,0.1); border-top:3px solid var(--terra); transition:transform 0.25s,box-shadow 0.25s; }
   .diff-item:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(40,55,74,0.08); }
   .diff-icon { font-size:22px; color:var(--terra); margin-bottom:12px; }
   .diff-title { font-family:'Cormorant Garamond',serif; font-size:18.4px; font-weight:600; color:var(--navy); margin-bottom:10px; }
-  .diff-body { font-size:13.5px; color:var(--muted); line-height:1.65; }
+  .diff-body { font-size:14px; color:var(--muted); line-height:1.65; }
   .cta-section { background:var(--navy-dk); padding:80px 60px; text-align:center; }
-  .cta-label { font-size:10px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:16px; }
+  .cta-label { font-size:12px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:16px; }
   .cta-title { font-family:'Cormorant Garamond',serif; font-size:clamp(29.9px,4.6vw,43.7px); font-weight:600; color:var(--white); line-height:1.2; margin-bottom:14px; }
   .cta-sub { font-size:15px; color:var(--cream-dk); margin-bottom:40px; }
   .contacts-row { display:flex; justify-content:center; gap:48px; flex-wrap:wrap; }
   .contact-block { text-align:center; }
-  .contact-name { font-size:11px; color:var(--muted); letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
+  .contact-name { font-size:12px; color:var(--muted); letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
   .contact-detail { font-size:15px; color:var(--cream); text-decoration:none; transition:color 0.2s; }
   .contact-detail:hover { color:var(--terra); }
   footer { background:#111b28; padding:1.8rem 60px; display:flex; align-items:center; justify-content:space-between; }
@@ -141,17 +141,30 @@
   .cta-btn { display:inline-block; background:var(--terra); color:var(--white); padding:0.9rem 2.5rem; font-family:'DM Sans',sans-serif; font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; border-radius:2px; transition:background 0.2s; margin-top:0.5rem; }
   .cta-btn:hover { background:var(--terra-lt); }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
+
+  /* ── ACCESIBILIDAD (BAS-267) ── */
+  .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
+  .skip-link:focus { top:1rem; }
+  main:focus { outline:none; }
+  .nav-hamburger { width:44px; height:44px; padding:0; align-items:center; justify-content:center; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation-duration:0.01ms !important; animation-delay:0s !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; transition-delay:0s !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+  }
+  .site-header { position:sticky; top:0; z-index:100; }
 </style>
 </head>
 <body>
-
-<nav id="nav">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+<nav id="nav" aria-label="Principal">
   <a class="nav-logo" href="index.html"><img src="images/logo_horizontal.png" alt="Equisé" /></a>
   <ul class="nav-links">
     <li><a href="index.html#propuesta">Propuesta</a></li>
     <li class="nav-dropdown" id="nav-dropdown">
-      <button class="nav-dropdown-toggle" id="services-toggle">Servicios <span class="dropdown-arrow">▾</span></button>
-      <ul class="dropdown-menu">
+      <button class="nav-dropdown-toggle" id="services-toggle" aria-expanded="false" aria-controls="services-menu">Servicios <span class="dropdown-arrow" aria-hidden="true">▾</span></button>
+      <ul class="dropdown-menu" id="services-menu">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -164,14 +177,15 @@
     <li><a href="index.html#nosotros">Nosotros</a></li>
     <li><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="nav-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
-  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 </nav>
+</header>
 <div class="mobile-menu" id="mobile-menu">
   <ul class="mobile-links">
     <li><a href="index.html#propuesta" class="mobile-link">Propuesta</a></li>
     <li class="mobile-accordion-item" id="mobile-accordion">
-      <button class="mobile-accordion-toggle">Servicios <span class="mobile-arrow">▾</span></button>
-      <ul class="mobile-accordion-body">
+      <button class="mobile-accordion-toggle" aria-expanded="false" aria-controls="mobile-services">Servicios <span class="mobile-arrow" aria-hidden="true">▾</span></button>
+      <ul class="mobile-accordion-body" id="mobile-services">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -185,6 +199,7 @@
     <li class="mobile-cta-wrap"><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="mobile-link mobile-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
 </div>
+<main id="contenido" tabindex="-1">
 
 
 <section class="hero">
@@ -282,6 +297,7 @@
 </section>
 
 
+</main>
 <footer>
   <p class="footer-logo"><img src="images/logo_horizontal.png" alt="Equisé" /></p>
   <p class="footer-copy">www.equise.com.ar · Buenos Aires, Argentina · <a href="privacidad.html" style="color:inherit">Política de privacidad</a></p>
@@ -300,6 +316,26 @@
   ac.querySelector('.mobile-accordion-toggle').addEventListener('click',()=>ac.classList.toggle('open'));
 </script>
 
+<script>
+  // Accesibilidad (BAS-267): aria-expanded sincronizado con los menús y Escape para cerrar
+  (function(){
+    function sync(btn, box, labels){
+      if(!btn||!box) return;
+      var upd=function(){ var o=box.classList.contains('open'); btn.setAttribute('aria-expanded', o?'true':'false'); if(labels) btn.setAttribute('aria-label', o?labels[1]:labels[0]); };
+      upd(); new MutationObserver(upd).observe(box,{attributes:true,attributeFilter:['class']});
+    }
+    sync(document.getElementById('services-toggle'), document.getElementById('nav-dropdown'));
+    sync(document.getElementById('nav-hamburger'), document.getElementById('mobile-menu'), ['Abrir menú','Cerrar menú']);
+    var acc=document.getElementById('mobile-accordion'); if(acc) sync(acc.querySelector('.mobile-accordion-toggle'), acc);
+    document.addEventListener('keydown', function(e){
+      if(e.key!=='Escape') return;
+      var dd=document.getElementById('nav-dropdown');
+      if(dd&&dd.classList.contains('open')){ dd.classList.remove('open'); var t=document.getElementById('services-toggle'); if(t) t.focus(); }
+      var mm=document.getElementById('mobile-menu'), hb=document.getElementById('nav-hamburger');
+      if(mm&&mm.classList.contains('open')&&hb){ hb.click(); hb.focus(); }
+    });
+  })();
+</script>
 <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/51373412.js"></script>
 </body>
 </html>
