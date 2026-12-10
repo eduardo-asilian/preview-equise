@@ -144,6 +144,8 @@
   @media (max-width: 900px) { .products-grid.three { grid-template-columns: 1fr; } }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
 
+  .stat-strip { align-items:flex-start; }
+  @media (max-width: 900px) { .stat-item { flex:1 1 100%; } }
   /* ── ACCESIBILIDAD (BAS-267) ── */
   .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
   .skip-link:focus { top:1rem; }
@@ -228,14 +230,14 @@
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-label">Servicio · Eventos y cultura</div>
-    <h1 class="hero-title">El encuentro es la herramienta<br>más subestimada<br>del <em>liderazgo.</em></h1>
+    <h1 class="hero-title">Eventos y cultura:<br>el encuentro, la herramienta<br>más subestimada del <em>liderazgo.</em></h1>
     <p class="hero-body">Los equipos se alinean cuando hay espacios bien diseñados para encontrarse, pensar juntos y decidir. <strong>Eso es lo que diseñamos.</strong></p>
   </div>
 </section>
 
 <div class="stat-strip">
-  <div class="stat-item"><span class="stat-num">3×</span><span class="stat-label">más compromiso en equipos con rituales de apertura y cierre de ciclo</span></div>
-  <div class="stat-item"><span class="stat-num">6 horas</span><span class="stat-label">bien facilitadas logran lo que meses de reuniones no consiguen</span></div>
+  <div class="stat-item"><span class="stat-num">3 formatos</span><span class="stat-label">talleres, eventos de inicio y cierre de ciclo, y espacios de bienestar</span></div>
+  <div class="stat-item"><span class="stat-num">½ a 2 días</span><span class="stat-label">de duración, según el objetivo y el equipo</span></div>
   <div class="stat-item"><span class="stat-num">+20 años</span><span class="stat-label">facilitando grupos, equipos y procesos de cultura organizacional</span></div>
 </div>
 
@@ -243,7 +245,7 @@
   <div class="section-header">
     <div class="sec-label">Lo que ofrecemos</div>
     <h2 class="sec-title">Tres tipos de encuentro.<br>Un mismo propósito.</h2>
-    <p class="sec-intro">Diseñamos cada espacio desde la realidad del equipo y el momento de la organización — no desde una metodología predefinida.</p>
+    <p class="sec-intro">Diseñamos cada espacio a partir de la situación del equipo y el momento de la organización, sin metodologías predefinidas.</p>
   </div>
   <div class="products-grid three">
     <div class="product-card">
@@ -253,7 +255,7 @@
       <div class="product-divider"></div>
       <p class="product-body">Diseñamos talleres a medida sobre las competencias o temáticas que el equipo necesita trabajar. Con metodologías activas y experienciales: nada de slides y exposición frontal.</p>
       <ul class="feature-list">
-        <li>Diagnóstico previo del equipo y sus necesidades reales</li>
+        <li>Diagnóstico previo del equipo y sus necesidades</li>
         <li>Diseño a medida: contenido, dinámica y metodología</li>
         <li>Facilitación experta con herramientas vivenciales</li>
         <li>Síntesis y materiales para sostener lo trabajado</li>
@@ -298,13 +300,13 @@
   <div class="section-header">
     <div class="sec-label light">Cómo trabajamos</div>
     <h2 class="sec-title light">Del diagnóstico a la acción.</h2>
-    <p class="sec-intro light">Cada encuentro que diseñamos parte de entender qué necesita realmente el equipo — no de una agenda predefinida.</p>
+    <p class="sec-intro light">Cada encuentro que diseñamos parte de entender qué necesita el equipo, no de una agenda predefinida.</p>
   </div>
   <div class="steps-grid">
-    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico del Equipo</div><div class="step-body">Entendemos el momento del equipo: su historia, sus dinámicas, lo que funciona y lo que genera fricción.</div></div>
-    <div class="step"><div class="step-num">02</div><div class="step-title">Diseño del Encuentro</div><div class="step-body">Diseñamos la agenda, las dinámicas y la metodología a medida del objetivo y el grupo. Nada es genérico.</div></div>
+    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico del equipo</div><div class="step-body">Entendemos el momento del equipo: su historia, sus dinámicas, lo que funciona y lo que genera fricción.</div></div>
+    <div class="step"><div class="step-num">02</div><div class="step-title">Diseño del encuentro</div><div class="step-body">Diseñamos la agenda, las dinámicas y la metodología a medida del objetivo y el grupo. Nada es genérico.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Facilitación</div><div class="step-body">Facilitamos el espacio con presencia, criterio y adaptación en tiempo real a lo que el grupo necesita.</div></div>
-    <div class="step"><div class="step-num">04</div><div class="step-title">Síntesis y Acción</div><div class="step-body">Documentamos lo trabajado y acompañamos la traducción de las conversaciones en compromisos concretos.</div></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Síntesis y acción</div><div class="step-body">Documentamos lo trabajado y acompañamos la traducción de las conversaciones en compromisos concretos.</div></div>
   </div>
 </section>
 
@@ -314,8 +316,8 @@
     <h2 class="sec-title">Lo que nos diferencia.</h2>
   </div>
   <div class="diff-grid">
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Facilitación desde RRHH</div><div class="diff-body">Diseñamos encuentros desde una mirada de gestión de personas — no desde la consultoría de procesos ni el coaching genérico.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Diseño a medida</div><div class="diff-body">Cada espacio parte de un diagnóstico real del equipo. No hay agendas predefinidas ni metodologías que se aplican igual en todos lados.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Facilitación desde RRHH</div><div class="diff-body">Diseñamos encuentros con la mirada de la gestión de personas, distinta de la consultoría de procesos o el coaching genérico.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Diseño a medida</div><div class="diff-body">Cada espacio parte de un diagnóstico del equipo. No hay agendas predefinidas ni metodologías que se aplican igual en todos lados.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Metodología experiencial</div><div class="diff-body">Trabajamos con dinámicas activas, vivenciales y participativas. Los equipos aprenden haciendo, no escuchando presentaciones.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la transferencia</div><div class="diff-body">No nos conformamos con que el encuentro sea bueno. Nos aseguramos de que lo trabajado se traduzca en compromisos concretos.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptación en tiempo real</div><div class="diff-body">Facilitamos con presencia y lectura permanente del grupo. Ajustamos la agenda cuando la dinámica del equipo lo requiere.</div></div>

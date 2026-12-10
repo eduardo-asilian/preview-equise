@@ -142,6 +142,8 @@
   .cta-btn:hover { background:var(--terra-lt); }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
 
+  .stat-strip { align-items:flex-start; }
+  @media (max-width: 900px) { .stat-item { flex:1 1 100%; } }
   /* ── ACCESIBILIDAD (BAS-267) ── */
   .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
   .skip-link:focus { top:1rem; }
@@ -226,14 +228,14 @@
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-label">Servicio · Formación y capacitación</div>
-    <h1 class="hero-title">La capacitación que transforma<br>es la que parte de tu<br><em>realidad.</em></h1>
-    <p class="hero-body">La capacitación que funciona parte de un diagnóstico real: qué necesita este equipo, en este contexto, para mejorar en lo que importa. <strong>Lo que diseñamos se aplica en el día a día.</strong></p>
+    <h1 class="hero-title">Formación y capacitación:<br>la que transforma parte<br>de tu <em>realidad.</em></h1>
+    <p class="hero-body">La capacitación que funciona parte de un diagnóstico: qué necesita este equipo, en este contexto, para mejorar en lo que importa. <strong>Lo que diseñamos se aplica en el día a día.</strong></p>
   </div>
 </section>
 
 <div class="stat-strip">
-  <div class="stat-item"><span class="stat-num">70-20-10</span><span class="stat-label">el aprendizaje real: 70% en práctica, 20% con otros, 10% en formación formal</span></div>
-  <div class="stat-item"><span class="stat-num">6–12 meses</span><span class="stat-label">el tiempo necesario para consolidar una nueva competencia en el día a día</span></div>
+  <div class="stat-item"><span class="stat-num">70-20-10</span><span class="stat-label">el modelo que guía el diseño: práctica, aprendizaje con otros y formación formal</span></div>
+  <div class="stat-item"><span class="stat-num">60/40</span><span class="stat-label">como mínimo, práctica sobre teoría en cada programa</span></div>
   <div class="stat-item"><span class="stat-num">+20 años</span><span class="stat-label">formando líderes y profesionales de RRHH en distintos sectores y contextos</span></div>
 </div>
 
@@ -241,7 +243,7 @@
   <div class="section-header">
     <div class="sec-label">Lo que ofrecemos</div>
     <h2 class="sec-title">Programas diseñados<br>para quien los recibe.</h2>
-    <p class="sec-intro">Trabajamos con dos públicos distintos con necesidades distintas — siempre desde el diagnóstico y siempre con metodología activa.</p>
+    <p class="sec-intro">Trabajamos con dos públicos que necesitan cosas distintas, siempre a partir de un diagnóstico y con metodología activa.</p>
   </div>
   <div class="products-grid">
     <div class="product-card">
@@ -249,7 +251,7 @@
       <h3 class="product-title">Programas de Desarrollo para Líderes</h3>
       <div class="product-subtitle">Para quienes tienen a cargo equipos y decisiones</div>
       <div class="product-divider"></div>
-      <p class="product-body">Líderes que gestionan bien las tareas no siempre gestionan bien las personas. Diseñamos programas para que los líderes desarrollen las competencias que necesitan en su contexto real — no en un aula genérica.</p>
+      <p class="product-body">Líderes que gestionan bien las tareas no siempre gestionan bien las personas. Diseñamos programas para que los líderes desarrollen las competencias que necesitan en su propio contexto, lejos del aula genérica.</p>
       <ul class="feature-list">
         <li>Diagnóstico de necesidades de desarrollo del grupo de líderes</li>
         <li>Diseño del programa: módulos, secuencia, metodología y duración</li>
@@ -257,7 +259,7 @@
         <li>Feedback y conversaciones de desempeño efectivas</li>
         <li>Delegación, seguimiento y accountability</li>
         <li>Comunicación y gestión de conflictos</li>
-        <li>Práctica real entre módulos con seguimiento individual</li>
+        <li>Práctica en el trabajo entre módulos, con seguimiento individual</li>
       </ul>
       <div class="product-badge"><div class="badge-dot"></div>Formato: programa de 3 a 6 meses con encuentros quincenales</div>
     </div>
@@ -284,13 +286,13 @@
   <div class="section-header">
     <div class="sec-label light">Cómo trabajamos</div>
     <h2 class="sec-title light">Del diagnóstico a la transferencia.</h2>
-    <p class="sec-intro light">No arrancamos con el contenido. Arrancamos entendiendo qué necesita el grupo — y de ahí diseñamos lo que realmente tiene sentido enseñar.</p>
+    <p class="sec-intro light">Arrancamos entendiendo qué necesita el grupo y recién después definimos qué tiene sentido enseñar.</p>
   </div>
   <div class="steps-grid">
-    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico de Necesidades</div><div class="step-body">Entendemos qué competencias necesita fortalecer el grupo, cuál es su nivel actual y qué contexto tiene que enfrentar en su trabajo real.</div></div>
-    <div class="step"><div class="step-num">02</div><div class="step-title">Diseño del Programa</div><div class="step-body">Diseñamos el programa a medida: contenidos, metodología, secuencia y formato. Priorizamos práctica sobre teoría en una proporción de al menos 60/40.</div></div>
+    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico de necesidades</div><div class="step-body">Entendemos qué competencias necesita fortalecer el grupo, cuál es su nivel actual y qué contexto tiene que enfrentar en su trabajo.</div></div>
+    <div class="step"><div class="step-num">02</div><div class="step-title">Diseño del programa</div><div class="step-body">Diseñamos el programa a medida: contenidos, metodología, secuencia y formato. Priorizamos práctica sobre teoría en una proporción de al menos 60/40.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Implementación</div><div class="step-body">Facilitamos cada encuentro con metodología activa y casos extraídos de la realidad del grupo. El aprendizaje ocurre haciendo, no escuchando.</div></div>
-    <div class="step"><div class="step-num">04</div><div class="step-title">Transferencia</div><div class="step-body">Diseñamos prácticas entre módulos para que lo aprendido se aplique. Hacemos seguimiento del impacto real en el trabajo cotidiano.</div></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Transferencia</div><div class="step-body">Diseñamos prácticas entre módulos para que lo aprendido se aplique. Hacemos seguimiento del impacto en el trabajo cotidiano.</div></div>
   </div>
 </section>
 
@@ -300,11 +302,11 @@
     <h2 class="sec-title">Lo que nos diferencia.</h2>
   </div>
   <div class="diff-grid">
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Parte del diagnóstico real</div><div class="diff-body">Cada programa parte de entender qué necesita el grupo específico que va a participar — su contexto, su nivel actual y los desafíos que enfrenta en su trabajo real.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Parte de un diagnóstico</div><div class="diff-body">Cada programa parte de entender qué necesita el grupo específico que va a participar — su contexto, su nivel actual y los desafíos que enfrenta en su trabajo.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Metodología activa y experiencial</div><div class="diff-body">Más práctica que teoría. Trabajamos con casos reales, role-playing, análisis de situaciones del propio contexto y reflexión grupal.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la aplicación</div><div class="diff-body">Diseñamos prácticas entre módulos y hacemos seguimiento para que lo aprendido se traslade al trabajo real — no se quede en el cuaderno.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la aplicación</div><div class="diff-body">Diseñamos prácticas entre módulos y hacemos seguimiento para que lo aprendido se traslade al trabajo y no se quede en el cuaderno.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Experiencia directa en liderazgo</div><div class="diff-body">Hemos liderado equipos durante más de 20 años. Enseñamos desde la experiencia propia, no desde manuales de gestión.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Formadores y practicantes</div><div class="diff-body">Seguimos activos en procesos de RRHH reales mientras formamos. Lo que enseñamos está anclado en la práctica actual — no en manuales de gestión de hace diez años.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Formadores y practicantes</div><div class="diff-body">Seguimos trabajando en procesos de RRHH mientras formamos. Lo que enseñamos sale de la práctica actual, no de manuales de gestión de hace diez años.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Integración con el contexto</div><div class="diff-body">Articulamos el programa con el momento de la organización: cambios de estructura, procesos de desempeño, nuevas políticas de RRHH.</div></div>
   </div>
 </section>
@@ -312,7 +314,7 @@
 <section class="cta-section">
   <div class="cta-label">Empezamos con una conversación</div>
   <h2 class="cta-title">¿Qué competencias necesita<br>desarrollar tu equipo hoy?</h2>
-  <p class="cta-sub">30 minutos para entender el punto de partida y diseñar algo que realmente funcione.</p>
+  <p class="cta-sub">30 minutos para entender el punto de partida y diseñar algo que funcione.</p>
   
   <a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="cta-btn" target="_blank" rel="noopener">Conversemos →</a>
 </section>

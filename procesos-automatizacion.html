@@ -142,6 +142,8 @@
   .cta-btn:hover { background:var(--terra-lt); }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
 
+  .stat-strip { align-items:flex-start; }
+  @media (max-width: 900px) { .stat-item { flex:1 1 100%; } }
   /* ── ACCESIBILIDAD (BAS-267) ── */
   .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
   .skip-link:focus { top:1rem; }
@@ -226,22 +228,22 @@
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-label">Servicio · Procesos y automatización</div>
-    <h1 class="hero-title">Decidir bien requiere datos.<br>Tenerlos requiere<br><em>proceso.</em></h1>
-    <p class="hero-body">La mayoría de las áreas de RRHH trabajan con intuición y planillas. Ayudamos a instalar procesos claros, indicadores útiles y herramientas que <strong>realmente se usan.</strong></p>
+    <h1 class="hero-title">Procesos y automatización:<br>decidir bien requiere datos,<br>y tenerlos requiere <em>proceso.</em></h1>
+    <p class="hero-body">La mayoría de las áreas de RRHH trabajan con intuición y planillas. Ayudamos a instalar procesos claros, indicadores útiles y herramientas que <strong>el equipo usa.</strong></p>
   </div>
 </section>
 
 <div class="stat-strip">
-  <div class="stat-item"><span class="stat-num">40%</span><span class="stat-label">del tiempo del área se pierde en tareas manuales o sin proceso definido</span></div>
-  <div class="stat-item"><span class="stat-num">3×</span><span class="stat-label">más rápido el time-to-hire con un ATS bien configurado y adoptado</span></div>
-  <div class="stat-item"><span class="stat-num">+15 KPIs</span><span class="stat-label">clave para medir lo que realmente importa en el área de personas</span></div>
+  <div class="stat-item"><span class="stat-num">2 frentes</span><span class="stat-label">procesos e indicadores, e implementación de ATS</span></div>
+  <div class="stat-item"><span class="stat-num">1 tablero</span><span class="stat-label">de indicadores, con el mapa de procesos</span></div>
+  <div class="stat-item"><span class="stat-num">4 etapas</span><span class="stat-label">relevamiento, diseño, implementación y adopción</span></div>
 </div>
 
 <section class="section alt">
   <div class="section-header">
     <div class="sec-label">Lo que ofrecemos</div>
     <h2 class="sec-title">Datos que informan.<br>Procesos que funcionan.</h2>
-    <p class="sec-intro">Primero ordenamos los procesos — y de ahí elegimos las herramientas que tienen sentido para cada realidad. La tecnología viene después, siempre.</p>
+    <p class="sec-intro">Primero ordenamos los procesos y después elegimos las herramientas que tienen sentido en cada caso. La tecnología viene después, siempre.</p>
   </div>
   <div class="products-grid">
     <div class="product-card">
@@ -265,13 +267,13 @@
       <h3 class="product-title">Implementación de ATS</h3>
       <div class="product-subtitle">El sistema correcto, bien configurado, bien adoptado</div>
       <div class="product-divider"></div>
-      <p class="product-body">Muchos equipos tienen un ATS que nadie usa o que genera más trabajo que el que ahorra. Ayudamos a elegir, configurar e implementar el sistema adecuado para la realidad de cada organización — y acompañamos la adopción real del equipo.</p>
+      <p class="product-body">Muchos equipos tienen un ATS que nadie usa o que genera más trabajo que el que ahorra. Ayudamos a elegir, configurar e implementar el sistema adecuado para cada organización, y acompañamos al equipo hasta que lo adopta.</p>
       <ul class="feature-list">
-        <li>Diagnóstico del proceso de selección actual y sus necesidades reales</li>
+        <li>Diagnóstico del proceso de selección actual y sus necesidades</li>
         <li>Evaluación y selección del ATS adecuado según tamaño, volumen y presupuesto</li>
         <li>Configuración del sistema: flujos, etapas, roles y automatizaciones</li>
         <li>Carga inicial y migración de información existente</li>
-        <li>Capacitación del equipo de selección en el uso real del sistema</li>
+        <li>Capacitación del equipo de selección en el uso cotidiano del sistema</li>
         <li>Acompañamiento durante las primeras búsquedas para asegurar la adopción</li>
         <li>Definición de los indicadores que el ATS debe generar</li>
       </ul>
@@ -284,13 +286,13 @@
   <div class="section-header">
     <div class="sec-label light">Cómo trabajamos</div>
     <h2 class="sec-title light">Proceso antes que herramienta.</h2>
-    <p class="sec-intro light">Arrancamos entendiendo qué necesita realmente el área — qué procesos existen, dónde se pierde tiempo, qué datos faltan. De ahí decidimos qué instalar y cómo.</p>
+    <p class="sec-intro light">Arrancamos entendiendo qué necesita el área: qué procesos existen, dónde se pierde tiempo y qué datos faltan. De ahí decidimos qué instalar y cómo.</p>
   </div>
   <div class="steps-grid">
     <div class="step"><div class="step-num">01</div><div class="step-title">Relevamiento</div><div class="step-body">Mapeamos cómo funciona hoy el área: qué procesos existen, cuáles son manuales, dónde se pierde tiempo y qué datos no se tienen.</div></div>
     <div class="step"><div class="step-num">02</div><div class="step-title">Diseño</div><div class="step-body">Diseñamos los procesos mejorados y el sistema de indicadores. Definimos qué herramientas tienen sentido antes de evaluar proveedores.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Implementación</div><div class="step-body">Configuramos e implementamos las herramientas seleccionadas. Acompañamos cada paso para que quede bien hecho desde el principio.</div></div>
-    <div class="step"><div class="step-num">04</div><div class="step-title">Adopción</div><div class="step-body">Capacitamos al equipo, acompañamos las primeras semanas de uso real y ajustamos lo que haga falta para que el sistema se use.</div></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Adopción</div><div class="step-body">Capacitamos al equipo, acompañamos las primeras semanas de uso y ajustamos lo que haga falta para que el sistema se use.</div></div>
   </div>
 </section>
 
@@ -300,12 +302,12 @@
     <h2 class="sec-title">Lo que nos diferencia.</h2>
   </div>
   <div class="diff-grid">
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Proceso antes que tecnología</div><div class="diff-body">Empezamos por entender el proceso y la realidad del equipo — y de ahí elegimos la herramienta que tiene sentido. El software viene después del diagnóstico.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la adopción real</div><div class="diff-body">Un sistema que nadie usa es peor que no tener ninguno. Acompañamos la implementación hasta que el equipo lo usa con naturalidad.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Indicadores que se usan</div><div class="diff-body">Diseñamos tableros simples y útiles — no reportes que se generan una vez y se olvidan. Los datos tienen que servir para decidir.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado a PyMEs</div><div class="diff-body">Pensamos el sistema en función del equipo que lo va a usar: su tamaño, su madurez y sus procesos reales. La escala importa.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada de RRHH, no de IT</div><div class="diff-body">Configuramos los sistemas desde la lógica del proceso de selección y gestión de personas — no desde la perspectiva técnica.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Al día con las plataformas actuales</div><div class="diff-body">Evaluamos y trabajamos con herramientas modernas — desde ATS especializados hasta plataformas integrales. Conocemos sus diferencias y sabemos qué tiene sentido en cada caso.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Proceso antes que tecnología</div><div class="diff-body">Empezamos por entender el proceso y al equipo, y después elegimos la herramienta que tiene sentido. El software viene después del diagnóstico.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la adopción</div><div class="diff-body">Un sistema que nadie usa es peor que no tener ninguno. Acompañamos la implementación hasta que el equipo lo usa con naturalidad.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Indicadores que se usan</div><div class="diff-body">Diseñamos tableros simples que se consultan, en lugar de reportes que se generan una vez y se olvidan. Los datos tienen que servir para decidir.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado a PyMEs</div><div class="diff-body">Pensamos el sistema en función del equipo que lo va a usar: su tamaño, su madurez y sus procesos. La escala importa.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada de RRHH, no de IT</div><div class="diff-body">Configuramos los sistemas con la lógica de la selección y la gestión de personas, más que con la perspectiva técnica.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Al día con las plataformas actuales</div><div class="diff-body">Evaluamos y trabajamos con herramientas actuales, desde ATS especializados hasta plataformas que cubren toda la gestión de personas. Conocemos sus diferencias y sabemos qué tiene sentido en cada caso.</div></div>
   </div>
 </section>
 
